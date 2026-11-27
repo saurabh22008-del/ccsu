@@ -1,0 +1,41 @@
+2026-11-26 16:20:24,229 INFO error: Batch worker stopped: Error: BrowserType.launch: Executable doesn't exist at C:\Users\PC\AppData\Local\ms-playwright\chromium-1255\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-11-26 16:21:54,230 INFO error: Batch worker stopped: Error: BrowserType.launch: Executable doesn't exist at C:\Users\PC\AppData\Local\ms-playwright\chromium-1255\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-11-26 16:22:00,242 INFO error: Batch worker stopped: Error: BrowserType.launch: Executable doesn't exist at C:\Users\PC\AppData\Local\ms-playwright\chromium-1255\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-11-26 16:22:16,741 INFO error: Batch worker stopped: Error: BrowserType.launch: Executable doesn't exist at C:\Users\PC\AppData\Local\ms-playwright\chromium-1255\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-11-26 16:28:09,242 INFO portal_blocked: The portal form did not load before the timeout; resume after checking the connection.
+2026-11-26 16:32:49,734 INFO error: Batch worker stopped: TargetClosedError: Locator.wait_for: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("#roll") to be visible
+
